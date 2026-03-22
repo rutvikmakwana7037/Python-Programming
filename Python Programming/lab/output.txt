@@ -1,0 +1,8 @@
+python: 4
+is: 3
+fun: 1
+powerful: 1
+easy: 1
+to: 1
+learn: 2
+well: 1

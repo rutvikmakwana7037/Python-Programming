@@ -1,0 +1,2 @@
+Details of student 0RNo.: 101 Name: ABC Avrage: 59.67
+Details of student 1RNo.: 102 Name: XYZ Avrage: 60.33
